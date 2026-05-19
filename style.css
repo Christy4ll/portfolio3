@@ -1,0 +1,25 @@
+header {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+}
+
+
+h1{
+    color: blue;
+    font-size: 30px;
+    text-align: center;
+}
+
+p {
+    background-color: aqua;
+    padding: 30px;
+    font-size: 2opx;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
